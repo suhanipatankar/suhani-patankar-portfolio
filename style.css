@@ -1,0 +1,116 @@
+/* ---------- COLOURS (estimated from the Figma design) ----------
+   maroon  #7B1815   pink  #EBC0D0   stripe pink #D27A9C
+   green   #B0C486   cyan  #BDEBFA   pale blue   #DAF3FB        */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Poppins', sans-serif; }
+a { text-decoration: none; }
+img { display: block; }
+
+/* NAV */
+.nav { background: #B0C486; padding: 14px 32px; display: flex; gap: 28px; }
+.nav a { color: #7B1815; font-size: 14px; letter-spacing: 1px; }
+
+/* HERO */
+.hero {
+  position: relative; min-height: 640px; overflow: hidden; padding: 50px 48px;
+  background: repeating-linear-gradient(90deg, #7B1815 0, #7B1815 22px, #D27A9C 22px, #D27A9C 44px);
+}
+.hi { color: #fff; font-family: 'Titan One', sans-serif; font-size: 36px; }
+.name {
+  color: #BDEBFA; font-family: 'Titan One', sans-serif;
+  font-size: 150px; line-height: 0.9; position: relative; z-index: 2;
+}
+.hero-photo { position: absolute; right: 60px; bottom: 0; height: 520px; }
+.sticky-note {
+  position: absolute; left: 32px; bottom: 30px; width: 150px; padding: 18px;
+  background: #F6EE8A; color: #3a2a00; font-weight: 600; font-size: 15px;
+  transform: rotate(-8deg);
+}
+
+/* ABOUT */
+.about { background: #B0C486; padding: 90px 24px; text-align: center; }
+.about-title { color: #BDEBFA; font-family: 'Titan One', sans-serif; font-size: 36px; margin-bottom: 16px; }
+.about-text { color: #fff; font-size: 19px; line-height: 1.6; max-width: 720px; margin: 0 auto; }
+
+/* BANNER */
+.banner {
+  background: #EBC0D0; color: #D27A9C; text-align: center; padding: 36px 24px;
+  font-family: 'Titan One', sans-serif; font-size: 56px; line-height: 1.05;
+}
+
+/* GALLERY */
+.gallery {
+  background: #7B1815; padding: 80px 40px;
+  display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; align-items: center;
+}
+.frame { height: 240px; }
+.f1 { transform: rotate(-3deg); }
+.f2 { height: 280px; transform: rotate(2deg); }
+.f3 { height: 210px; transform: rotate(-1deg); }
+.f4 { height: 190px; transform: rotate(3deg); }
+.f5 { transform: rotate(-2deg); }
+.f6 { height: 250px; transform: rotate(1deg); }
+.f7 { height: 200px; transform: rotate(-3deg); }
+.f8 { height: 190px; transform: rotate(2deg); }
+
+/* STAR STRIP */
+.stars { background: #B0C486; color: #F29BC4; font-size: 30px; text-align: center; padding: 10px 0; overflow: hidden; white-space: nowrap; }
+
+/* I'M GOOD AT */
+.skills { background: #EBC0D0; padding: 90px 40px; text-align: center; }
+.skills-title { color: #7B1815; font-family: 'Titan One', sans-serif; font-size: 40px; margin-bottom: 36px; }
+.skills-row { display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; align-items: flex-end; }
+.skill img { height: 220px; margin: 0 auto; }
+.skill-label { color: #7B1815; font-family: 'Titan One', sans-serif; font-size: 20px; margin-top: 12px; }
+
+/* HAPPY PLACE */
+.happy { background: #B0C486; padding: 80px 32px; text-align: center; }
+.happy-title { color: #fff; font-family: 'Titan One', sans-serif; font-size: 44px; line-height: 1.1; max-width: 900px; margin: 0 auto 14px; }
+.happy-tag {
+  display: inline-block; background: #C8201C; color: #fff; font-size: 13px; font-weight: 600;
+  padding: 6px 14px; border-radius: 20px; transform: rotate(6deg);
+}
+.polaroids { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 40px; }
+.polaroid { width: 150px; margin: 0 -10px; }
+
+/* CALL ME */
+.call { background: #7B1815; padding: 90px 40px; }
+.call-bar {
+  max-width: 1000px; margin: 0 auto; background: #DAF3FB; border: 4px solid #EBC0D0;
+  border-radius: 14px; padding: 30px 40px; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+}
+.phone { height: 110px; border-radius: 8px; }
+.call-btn {
+  background: #EBC0D0; border: 3px solid #B0C486; border-radius: 10px; color: #7B1815;
+  font-size: 20px; padding: 20px 38px;
+}
+
+/* FOOTER */
+.footer { background: #DAF3FB; padding: 60px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
+.contact { display: flex; flex-direction: column; gap: 10px; }
+.contact a { color: #7B1815; font-size: 15px; }
+.together { color: #BDEBFA; font-family: 'Titan One', sans-serif; font-size: 72px; line-height: 0.95; text-align: right; -webkit-text-stroke: 1px #9fd6ec; }
+
+/* TABLET */
+@media (max-width: 991px) {
+  .name { font-size: 96px; }
+  .hero-photo { height: 380px; right: 24px; }
+  .banner { font-size: 36px; }
+}
+
+/* PHONE */
+@media (max-width: 600px) {
+  .hero { min-height: 520px; padding: 32px 20px; }
+  .name { font-size: 56px; }
+  .hero-photo { height: 260px; right: 8px; }
+  .about, .skills, .happy, .call { padding: 56px 20px; }
+  .about-text { font-size: 16px; }
+  .banner { font-size: 26px; }
+  .gallery { padding: 48px 16px; }
+  .frame { height: 150px !important; }
+  .happy-title { font-size: 26px; }
+  .polaroid { width: 90px; }
+  .call-bar { flex-direction: column; padding: 24px; }
+  .together { font-size: 40px; text-align: left; }
+}
